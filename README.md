@@ -36,6 +36,30 @@ ng build
 
 This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
 
+![WhatsApp Image 2025-12-02 à 00 12 53_1486069b](https://github.com/user-attachments/assets/a59b7494-3edf-45ed-824c-5dafbb84da61)
+
+
+![WhatsApp Image 2025-12-02 à 00 12 53_e041ac50](https://github.com/user-attachments/assets/8c4d206d-143f-4af5-a6d0-060c988cb59b)
+
+
+![WhatsApp Image 2025-12-02 à 00 12 53_5bd980a9](https://github.com/user-attachments/assets/c71b30a6-c976-4f05-bb81-db3442ed0b73)
+
+
+![WhatsApp Image 2025-12-02 à 00 12 53_318919d8](https://github.com/user-attachments/assets/6358f3ab-75b8-458b-8a92-4a0cd9dccb8d)
+
+
+![WhatsApp Image 2025-12-02 à 00 12 54_4db70e1c](https://github.com/user-attachments/assets/f521ca82-b3ad-41c8-ae56-c31a426d39ae)
+
+
+![WhatsApp Image 2025-12-02 à 00 12 54_dd52541a](https://github.com/user-attachments/assets/7b3d7237-5abe-4f68-b418-96e6b0095dd8)
+
+
+![WhatsApp Image 2025-12-02 à 00 20 45_a519e2d8](https://github.com/user-attachments/assets/4a068e04-18b7-4bc9-92cf-a14b72fcf53e)
+
+
+![WhatsApp Image 2025-12-02 à 00 55 38_d476d633](https://github.com/user-attachments/assets/290a1ee5-8bdb-47c2-b482-763ebaffdeaf)
+
+
 ## Running unit tests
 
 To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
